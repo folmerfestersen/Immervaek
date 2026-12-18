@@ -15,8 +15,8 @@
     { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg" },
     { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg" },
     { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg" },
-    { title: "Korpset", channel: "", type: "tv", img: "assets/projekter/korpset.jpg" },
-    { title: "En særlig samtale", channel: "", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg" },
+    { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg" },
+    { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg" },
     { title: "Skabelonloftet", channel: "Video for eventstedet", type: "branded", img: "assets/projekter/skabelonloftet.jpg" },
   ];
 

@@ -123,3 +123,4 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
 a.card .pic::after{content:"";position:absolute;left:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.9) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%2317533d'/%3E%3C/svg%3E") center/28px no-repeat;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:transform .2s}
 a.card:hover .pic::after{transform:scale(1.1)}
 .card .play{display:inline-block;margin-top:6px;font-weight:700;font-size:15px;color:var(--accent);border-bottom:2px solid currentColor}
+.tv .card .play{color:var(--mint)}

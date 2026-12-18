@@ -12,12 +12,12 @@
   // Projekter. "type" bestemmer om de vises under TV eller Branded content.
   // Læg rigtige stills i assets/projekter og ret "img" til fx .jpg.
   const projects = [
-    { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png" },
-    { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg" },
-    { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg" },
-    { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg" },
+    { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png", url: "https://play.tv2.dk/serie/ae-spritte-et-flydende-faellesskab-tvsyd", cta: "Se serien" },
+    { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg", url: "https://underholdning.tv2.dk/2026-11-26-boksen-vender-tilbage-her-er-de-nye-deltagere", cta: "Læs om sæsonen" },
+    { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg", url: "https://play.tv2.dk/serie/foerst-til-verdens-ende-tv2/6", cta: "Se sæson 6" },
     { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg" },
     { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg", logo: "assets/projekter/en-saerlig-samtale-titel.png", ovs: "width:36%;left:4%;right:auto;margin:0;bottom:5%" },
+    { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg", url: "https://www.dr.dk/drtv/serie/klam_494237", cta: "Se serien" },
     { title: "Hvad giver en by sjæl?", channel: "Skabelonloftet", type: "branded", img: "assets/projekter/skabelonloftet-by-sjael.jpg", url: "https://vimeo.com/1029267544" },
     { title: "Film om stedet", channel: "Skabelonloftet", type: "branded", img: "assets/projekter/skabelonloftet-film.jpg", url: "https://vimeo.com/1036407353" },
   ];
@@ -30,7 +30,7 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   const card = p => p.url ? `
-    <a class="card" href="${esc(p.url)}" target="_blank" rel="noopener">${cardInner(p)}<span class="play">Se videoen</span></a>` : `
+    <a class="card" href="${esc(p.url)}" target="_blank" rel="noopener">${cardInner(p)}<span class="play">${esc(p.cta || "Se videoen")}</span></a>` : `
     <article class="card">${cardInner(p)}</article>`;
 
   const cardInner = p => `

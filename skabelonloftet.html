@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skabelonloftet · Immervæk</title>
+<meta name="claude:search" content="Underside på Immervæks hjemmeside med to branded content-videoer lavet for eventstedet Skabelonloftet i København. Siden viser videoerne indlejret fra Vimeo under en grøn top med logo.">
+<meta name="description" content="To film Immervæk har lavet for eventstedet Skabelonloftet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand draw" href="index.html" aria-label="Immervæk, til forsiden"><span aria-hidden="true">IMMER</span><svg class="check" viewBox="0 0 100 72" aria-hidden="true"><path pathLength="1" d="M6 8 L40 62 L108 -30"/></svg><span aria-hidden="true">ÆK</span></a>
+  <nav>
+    <a href="index.html#tv">TV</a>
+    <a href="index.html#branded">Branded content</a>
+    <a href="index.html#os">Om os</a>
+    <a href="index.html#kontakt">Kontakt</a>
+  </nav>
+</header>
+
+<main>
+  <section class="case-hero">
+    <div class="wrap">
+      <a class="back" href="index.html#branded">← Tilbage til branded content</a>
+      <p class="kicker">Branded content</p>
+      <h1>Skabelonloftet</h1>
+      <p class="lead">To film, vi har lavet for eventstedet Skabelonloftet i København.</p>
+    </div>
+  </section>
+
+  <section class="videos">
+    <div class="wrap">
+      <figure>
+        <div class="frame"><iframe src="https://player.vimeo.com/video/1029267544?dnt=1" title="Hvad giver en by sjæl?" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+        <figcaption>Hvad giver en by sjæl?</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><iframe src="https://player.vimeo.com/video/1036407353?dnt=1" title="Skabelonloftet" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+        <figcaption>Skabelonloftet</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© Immervæk 2026</span>
+  <a href="index.html">Til forsiden</a>
+</footer>
+
+<script>
+{
+  const brand = document.querySelector(".brand");
+  brand.addEventListener("mouseenter", () => { brand.classList.remove("draw"); void brand.offsetWidth; brand.classList.add("draw"); });
+}
+</script>
+</body>
+</html>

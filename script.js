@@ -18,8 +18,7 @@
     { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg", url: "https://play.tv2.dk/serie/korpset-tv2echo/9", cta: "Se serien" },
     { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg", logo: "assets/projekter/en-saerlig-samtale-titel.png", ovs: "width:36%;left:4%;right:auto;margin:0;bottom:5%", url: "https://www.dr.dk/drtv/se/en-saerlig-samtale_-kasper-hjulmand_454058", cta: "Se afsnittet" },
     { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg", url: "https://www.dr.dk/drtv/serie/klam_494237", cta: "Se serien" },
-    { title: "Hvad giver en by sjæl?", channel: "Skabelonloftet", type: "branded", img: "assets/projekter/skabelonloftet-by-sjael.jpg", url: "https://vimeo.com/1029267544" },
-    { title: "Film om stedet", channel: "Skabelonloftet", type: "branded", img: "assets/projekter/skabelonloftet-film.jpg", url: "https://vimeo.com/1036407353" },
+    { title: "Skabelonloftet", channel: "Video for eventstedet", type: "branded", img: "assets/projekter/skabelonloftet.jpg", url: "skabelonloftet.html", cta: "Se videoerne" },
   ];
 
   const team = [
@@ -30,7 +29,7 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   const card = p => p.url ? `
-    <a class="card" href="${esc(p.url)}" target="_blank" rel="noopener">${cardInner(p)}<span class="play">${esc(p.cta || "Se videoen")}</span></a>` : `
+    <a class="card" href="${esc(p.url)}"${/^https?:/.test(p.url) ? ' target="_blank" rel="noopener"' : ""}>${cardInner(p)}<span class="play">${esc(p.cta || "Se videoen")}</span></a>` : `
     <article class="card">${cardInner(p)}</article>`;
 
   const cardInner = p => `

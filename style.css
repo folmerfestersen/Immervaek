@@ -34,10 +34,12 @@ h2{font-size:clamp(40px,7vw,84px)}
 .btn.ghost{background:transparent;color:var(--deep);box-shadow:inset 0 0 0 2px var(--deep)}
 .btn.ghost:hover,.btn.ghost:focus-visible{background:var(--deep);color:#fff}
 .hero-pics{position:relative;aspect-ratio:1/1}
-.hero-pics img{position:absolute;width:78%;border-radius:14px;box-shadow:0 24px 48px rgba(20,20,26,.25)}
-.hero-pics img:nth-child(1){top:0;right:0;transform:rotate(3deg)}
-.hero-pics img:nth-child(2){top:32%;left:0;transform:rotate(-4deg)}
-.hero-pics img:nth-child(3){bottom:0;right:6%;transform:rotate(2deg)}
+.hero-pics>*{position:absolute;width:78%;border-radius:14px;box-shadow:0 24px 48px rgba(20,20,26,.25)}
+.hero-pics>:nth-child(1){top:0;right:0;transform:rotate(3deg)}
+.hero-pics>:nth-child(2){top:32%;left:0;transform:rotate(-4deg)}
+.hero-pics>:nth-child(3){bottom:0;right:6%;transform:rotate(2deg)}
+.hero-pics .front img{width:100%;border-radius:14px}
+.hero-pics .front .ov{position:absolute;left:0;right:0;bottom:6%;margin:0 auto;width:46%;filter:drop-shadow(0 2px 8px rgba(0,0,0,.6))}
 
 /* Logos */
 .logos{background:var(--paper);padding:48px clamp(16px,4vw,40px);text-align:center;border-bottom:2px solid var(--ink)}

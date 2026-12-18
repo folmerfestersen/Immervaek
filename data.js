@@ -24,7 +24,7 @@ window.IMMERVAEK = {
       slug: "forst-til-verdens-ende", title: "Først til verdens ende, sæson 6", card: "Først til verdens ende", channel: "TV 2", type: "tv",
       img: "assets/projekter/forst-til-verdens-ende.jpg",
       roles: [{ who: "Mikkel", role: "DIT og dronefotograf" }, { who: "Tobias", role: "Posttilrettelægger" }],
-      text: ["Mikkel var med på turen som DIT og dronefotograf. Dronebillederne kan især ses i afsnit 4.", "Tobias var posttilrettelægger på sæsonen."],
+      text: ["Mikkel var med på turen som DIT og dronefotograf.", "Tobias var posttilrettelægger på sæsonen."],
       links: [{ label: "Se sæson 6 på TV 2 Play", url: "https://play.tv2.dk/serie/foerst-til-verdens-ende-tv2/6" }],
     },
     {

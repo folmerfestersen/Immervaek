@@ -29,7 +29,8 @@ window.IMMERVAEK = {
     },
     {
       slug: "korpset", title: "Korpset", channel: "TV 2", type: "tv",
-      img: "assets/projekter/korpset.jpg",
+      img: "assets/projekter/korpset.jpg", logo: "assets/projekter/korpset-titel.png",
+      ovs: "width:34%;left:4%;right:auto;margin:0;top:6%;bottom:auto",
       roles: [{ who: "Tobias", role: "Tilrettelægger" }],
       text: ["Tobias var tilrettelægger på serien."],
       links: [{ label: "Se serien på TV 2 Play", url: "https://play.tv2.dk/serie/korpset-tv2echo/9" }],

@@ -17,7 +17,7 @@
     { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg" },
     { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg" },
     { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg" },
-    { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg" },
+    { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg", logo: "assets/projekter/en-saerlig-samtale-titel.png", ovs: "width:36%;left:4%;right:auto;margin:0;bottom:5%" },
     { title: "Skabelonloftet", channel: "Video for eventstedet", type: "branded", img: "assets/projekter/skabelonloftet.jpg" },
   ];
 
@@ -30,7 +30,7 @@
 
   const card = p => `
     <article class="card">
-      <div class="pic"><img src="${esc(p.img)}" alt="Still fra ${esc(p.title)}" loading="lazy">${p.logo ? `<img class="ov" src="${esc(p.logo)}" alt="">` : ""}</div>
+      <div class="pic"><img src="${esc(p.img)}" alt="Still fra ${esc(p.title)}" loading="lazy">${p.logo ? `<img class="ov" src="${esc(p.logo)}" alt=""${p.ovs ? ` style="${esc(p.ovs)}"` : ""}>` : ""}</div>
       ${p.channel ? `<span class="ch">${esc(p.channel)}</span>` : `<span class="ch">&nbsp;</span>`}
       <span class="t">${esc(p.title)}</span>
     </article>`;

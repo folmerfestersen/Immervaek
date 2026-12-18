@@ -12,7 +12,7 @@
   // Projekter. "type" bestemmer om de vises under TV eller Branded content.
   // Læg rigtige stills i assets/projekter og ret "img" til fx .jpg.
   const projects = [
-    { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png", url: "https://play.tv2.dk/serie/ae-spritte-et-flydende-faellesskab-tvsyd" },
+    { title: "Æ Spritte - et flydende fællesskab", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png", url: "https://play.tv2.dk/serie/ae-spritte-et-flydende-faellesskab-tvsyd" },
     { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg", url: "https://underholdning.tv2.dk/2026-11-26-boksen-vender-tilbage-her-er-de-nye-deltagere" },
     { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg", url: "https://play.tv2.dk/serie/foerst-til-verdens-ende-tv2/6" },
     { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg", url: "https://play.tv2.dk/serie/korpset-tv2echo/9" },

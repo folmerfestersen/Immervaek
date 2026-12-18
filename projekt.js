@@ -30,8 +30,9 @@
       <section class="case-hero ${section}">
         <div class="wrap">
           <a class="back" href="index.html#${section}">← Tilbage til ${sectionName}</a>
-          <p class="kicker">${esc(p.channel)}${p.role ? ` · ${esc(p.role)}` : ""}</p>
+          <p class="kicker">${esc(p.channel)}</p>
           <h1>${esc(p.title)}</h1>
+          ${p.roles && p.roles.length ? `<dl class="roles">${p.roles.map(r => `<div><dt>${esc(r.who)}</dt><dd>${esc(r.role)}</dd></div>`).join("")}</dl>` : ""}
         </div>
       </section>
       <section class="case-body">

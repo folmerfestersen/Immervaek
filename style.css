@@ -162,3 +162,7 @@ a.card.ask .pic::after{display:none}
 .case-nav a:last-child{text-align:right}
 .case-nav small{display:block;font-weight:500;font-size:14px;opacity:.7}
 .case-nav a:hover{color:var(--accent)}
+.roles{display:flex;flex-wrap:wrap;gap:12px 40px;margin:28px 0 0}
+.roles div{min-width:0}
+.roles dt{font-size:14px;opacity:.75}
+.roles dd{margin:2px 0 0;font-weight:700;font-size:18px}

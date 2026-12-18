@@ -1,0 +1,54 @@
+{
+  // Kunder vi har lavet indhold for. Udskift SVG-filerne i assets/logoer med de officielle logoer.
+  const clients = [
+    { name: "TV Syd", logo: "assets/logoer/tv-syd.svg" },
+    { name: "TV 2", logo: "assets/logoer/tv2.svg" },
+    { name: "P3 TV", logo: "assets/logoer/p3.svg" },
+    { name: "24syv", logo: "assets/logoer/24syv.svg" },
+  ];
+
+  // Projekter. "type" bestemmer om de vises under TV eller Branded content.
+  // Læg rigtige stills i assets/projekter og ret "img" til fx .jpg.
+  const projects = [
+    { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.svg" },
+    { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.svg" },
+    { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.svg" },
+    { title: "Indhold til sociale medier", channel: "24syv", type: "branded", img: "assets/projekter/24syv-some.svg" },
+  ];
+
+  const team = [
+    { name: "Mikkel", initial: "M", role: "Tilrettelægger og medstifter", text: "Kort tekst om Mikkel: baggrund, uddannelse og de historier, han helst vil fortælle." },
+    { name: "Tobias", initial: "T", role: "Tilrettelægger og medstifter", text: "Kort tekst om Tobias: baggrund, uddannelse og de historier, han helst vil fortælle." },
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  const card = p => `
+    <article class="card">
+      <div class="pic"><img src="${esc(p.img)}" alt="Still fra ${esc(p.title)}" loading="lazy"></div>
+      <span class="ch">${esc(p.channel)}</span>
+      <span class="t">${esc(p.title)}</span>
+    </article>`;
+
+  document.getElementById("logo-list").innerHTML = clients
+    .map(c => `<li><img src="${esc(c.logo)}" alt="${esc(c.name)}"></li>`).join("");
+
+  document.getElementById("tv-grid").innerHTML = projects
+    .filter(p => p.type === "tv").map(card).join("");
+
+  document.getElementById("branded-grid").innerHTML = projects
+    .filter(p => p.type === "branded").map(card).join("") + `
+    <a class="card ask" href="#kontakt">
+      <div class="pic">Jeres historie her</div>
+      <span class="ch">Næste projekt</span>
+      <span class="t">Skriv til os</span>
+    </a>`;
+
+  document.getElementById("people").innerHTML = team.map(m => `
+    <div class="person">
+      <div class="ph" aria-hidden="true">${esc(m.initial)}</div>
+      <h3>${esc(m.name)}</h3>
+      <p class="role">${esc(m.role)}</p>
+      <p>${esc(m.text)}</p>
+    </div>`).join("");
+}

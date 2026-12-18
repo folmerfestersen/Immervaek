@@ -9,33 +9,22 @@
     { name: "Forlaget Cobolt", logo: "assets/logoer/cobolt.png" },
   ];
 
-  // Projekter. "type" bestemmer om de vises under TV eller Branded content.
-  // Læg rigtige stills i assets/projekter og ret "img" til fx .jpg.
-  const projects = [
-    { title: "Æ Spritte - et flydende fællesskab", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png", url: "https://play.tv2.dk/serie/ae-spritte-et-flydende-faellesskab-tvsyd" },
-    { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg", url: "https://underholdning.tv2.dk/2026-11-26-boksen-vender-tilbage-her-er-de-nye-deltagere" },
-    { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg", url: "https://play.tv2.dk/serie/foerst-til-verdens-ende-tv2/6" },
-    { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg", url: "https://play.tv2.dk/serie/korpset-tv2echo/9" },
-    { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg", logo: "assets/projekter/en-saerlig-samtale-titel.png", ovs: "width:36%;left:4%;right:auto;margin:0;bottom:5%", url: "https://www.dr.dk/drtv/se/en-saerlig-samtale_-kasper-hjulmand_454058" },
-    { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg", url: "https://www.dr.dk/drtv/serie/klam_494237" },
-    { title: "Skabelonloftet", channel: "Video for eventstedet", type: "branded", img: "assets/projekter/skabelonloftet.jpg", url: "skabelonloftet.html" },
-  ];
+  const projects = window.IMMERVAEK.projects;
 
   const team = [
-    { name: "Mikkel", initial: "M", photo: "assets/team/mikkel.jpg", role: "Tilrettelægger og medstifter", text: "Kort tekst om Mikkel: baggrund, uddannelse og de historier, han helst vil fortælle." },
-    { name: "Tobias", initial: "T", photo: "assets/team/tobias.jpg", role: "Tilrettelægger og medstifter", text: "Kort tekst om Tobias: baggrund, uddannelse og de historier, han helst vil fortælle." },
+    { name: "Mikkel", initial: "M", photo: "assets/team/mikkel.jpg", role: "Tilrettelægger og medstifter", text: "Kort tekst om Mikkel: baggrund, uddannelse og de historier, der betyder mest." },
+    { name: "Tobias", initial: "T", photo: "assets/team/tobias.jpg", role: "Tilrettelægger og medstifter", text: "Kort tekst om Tobias: baggrund, uddannelse og de historier, der betyder mest." },
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  const card = p => p.url ? `
-    <a class="card" href="${esc(p.url)}"${/^https?:/.test(p.url) ? ' target="_blank" rel="noopener"' : ""}>${cardInner(p)}</a>` : `
-    <article class="card">${cardInner(p)}</article>`;
+  const card = p => `
+    <a class="card" href="projekt.html#${esc(p.slug)}">${cardInner(p)}</a>`;
 
   const cardInner = p => `
       <div class="pic"><img src="${esc(p.img)}" alt="Still fra ${esc(p.title)}" loading="lazy">${p.logo ? `<img class="ov" src="${esc(p.logo)}" alt=""${p.ovs ? ` style="${esc(p.ovs)}"` : ""}>` : ""}</div>
       ${p.channel ? `<span class="ch">${esc(p.channel)}</span>` : `<span class="ch">&nbsp;</span>`}
-      <span class="t">${esc(p.title)}</span>`;
+      <span class="t">${esc(p.card || p.title)}</span>`;
 
   document.getElementById("logo-list").innerHTML = clients
     .map(c => `<li><img src="${esc(c.logo)}" alt="${esc(c.name)}"></li>`).join("");

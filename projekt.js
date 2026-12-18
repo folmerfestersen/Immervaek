@@ -1,0 +1,58 @@
+{
+  const all = window.IMMERVAEK.projects;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const main = document.getElementById("p");
+
+  const render = () => {
+    const slug = location.hash.slice(1);
+    const i = all.findIndex(p => p.slug === slug);
+    if (i < 0) { location.replace("index.html"); return; }
+    const p = all[i];
+    // Forrige/næste inden for samme kategori, så TV og branded content holdes adskilt.
+    const same = all.filter(x => x.type === p.type);
+    const j = same.indexOf(p);
+    const prev = same[(j - 1 + same.length) % same.length];
+    const next = same[(j + 1) % same.length];
+    const section = p.type === "tv" ? "tv" : "branded";
+    const sectionName = p.type === "tv" ? "TV" : "branded content";
+
+    document.title = `${p.title} · Immervæk`;
+
+    const media = p.videos && p.videos.length
+      ? p.videos.map(v => `
+          <figure>
+            <div class="frame"><iframe src="${esc(v.src)}" title="${esc(v.title)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+            <figcaption>${esc(v.title)}</figcaption>
+          </figure>`).join("")
+      : `<div class="case-pic"><img src="${esc(p.img)}" alt="${esc(p.title)}">${p.logo ? `<img class="ov" src="${esc(p.logo)}" alt=""${p.ovs ? ` style="${esc(p.ovs)}"` : ""}>` : ""}</div>`;
+
+    main.innerHTML = `
+      <section class="case-hero ${section}">
+        <div class="wrap">
+          <a class="back" href="index.html#${section}">← Tilbage til ${sectionName}</a>
+          <p class="kicker">${esc(p.channel)}${p.role ? ` · ${esc(p.role)}` : ""}</p>
+          <h1>${esc(p.title)}</h1>
+        </div>
+      </section>
+      <section class="case-body">
+        <div class="wrap">
+          <div class="case-media">${media}</div>
+          <div class="case-text">
+            ${p.text && p.text.length ? p.text.map(t => `<p>${esc(t)}</p>`).join("") : `<p class="note">Tekst om projektet kommer.</p>`}
+            ${p.links && p.links.length ? `<div class="case-links">${p.links.map(l => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} →</a>`).join("")}</div>` : ""}
+          </div>
+          <nav class="case-nav" aria-label="Andre projekter">
+            <a href="#${esc(prev.slug)}"><small>Forrige</small>${esc(prev.card || prev.title)}</a>
+            <a href="#${esc(next.slug)}"><small>Næste</small>${esc(next.card || next.title)}</a>
+          </nav>
+        </div>
+      </section>`;
+    window.scrollTo(0, 0);
+  };
+
+  addEventListener("hashchange", render);
+  render();
+
+  const brand = document.querySelector(".brand");
+  brand.addEventListener("mouseenter", () => { brand.classList.remove("draw"); void brand.offsetWidth; brand.classList.add("draw"); });
+}

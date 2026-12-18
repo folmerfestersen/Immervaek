@@ -8,7 +8,7 @@ Statisk hjemmeside (HTML, CSS og lidt JavaScript) for produktionsselskabet Immer
 ## Ret indhold
 - **Projekter, kundelogoer og team** ligger som lister øverst i `script.js`.
 - **Projektbilleder:** læg stills i `assets/projekter/` (fx `boksen.jpg`, 16:9) og ret `img` i `script.js`. De nuværende SVG'er er pladsholdere.
-- **Kundelogoer:** udskift SVG'erne i `assets/logoer/` med de officielle logoer.
+- **Kundelogoer:** ligger i `assets/logoer/` som kvadratiske PNG-filer.
 - **Tekster** til forside, "Historien kommer altid først" og kontakt står i `index.html`.
 - **Farver og skrift** styres af variablerne øverst i `style.css`.
 

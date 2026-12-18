@@ -1,10 +1,10 @@
 {
-  // Kunder vi har lavet indhold for. Udskift SVG-filerne i assets/logoer med de officielle logoer.
+  // Kunder vi har lavet indhold for. Logoerne ligger i assets/logoer.
   const clients = [
-    { name: "TV Syd", logo: "assets/logoer/tv-syd.svg" },
-    { name: "TV 2", logo: "assets/logoer/tv2.svg" },
-    { name: "P3 TV", logo: "assets/logoer/p3.svg" },
-    { name: "24syv", logo: "assets/logoer/24syv.svg" },
+    { name: "TV Syd", logo: "assets/logoer/tv-syd.png" },
+    { name: "TV 2", logo: "assets/logoer/tv2.png" },
+    { name: "P3 TV", logo: "assets/logoer/p3.png" },
+    { name: "24syv", logo: "assets/logoer/24syv.png" },
   ];
 
   // Projekter. "type" bestemmer om de vises under TV eller Branded content.

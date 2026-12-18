@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#f5c400"/>
-<circle cx="1260" cy="230" r="330" fill="#ff4a2a" opacity=".9"/>
-<rect x="-80" y="610" width="900" height="380" rx="190" fill="#1b2a6b" transform="rotate(-8 400 800)"/>
-<g fill="none" stroke="#ff4a2a" stroke-width="10" opacity=".5"><path d="M0 120 C300 60 500 220 800 150 S1300 40 1600 120"/></g>
+<rect width="1600" height="900" fill="#a8cdb0"/>
+<circle cx="1260" cy="230" r="330" fill="#b7a6ec" opacity=".9"/>
+<rect x="-80" y="610" width="900" height="380" rx="190" fill="#1f3a33" transform="rotate(-8 400 800)"/>
+<g fill="none" stroke="#b7a6ec" stroke-width="10" opacity=".5"><path d="M0 120 C300 60 500 220 800 150 S1300 40 1600 120"/></g>
 <text x="90" y="560" font-family="Anton, Impact, Arial Black, Arial, sans-serif" font-size="200" font-weight="900" fill="#fff">KLAM</text>
 <text x="96" y="640" font-family="Arial, sans-serif" font-weight="700" font-size="44" fill="#fff" opacity=".85">P3 TV</text>
 <text x="1510" y="860" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#fff" opacity=".6">Pladsholder: udskift med still fra produktionen</text>

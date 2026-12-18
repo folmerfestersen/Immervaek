@@ -12,13 +12,13 @@
   // Projekter. "type" bestemmer om de vises under TV eller Branded content.
   // Læg rigtige stills i assets/projekter og ret "img" til fx .jpg.
   const projects = [
-    { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png", url: "https://play.tv2.dk/serie/ae-spritte-et-flydende-faellesskab-tvsyd", cta: "Se serien" },
-    { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg", url: "https://underholdning.tv2.dk/2026-11-26-boksen-vender-tilbage-her-er-de-nye-deltagere", cta: "Læs om sæsonen" },
-    { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg", url: "https://play.tv2.dk/serie/foerst-til-verdens-ende-tv2/6", cta: "Se sæson 6" },
-    { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg", url: "https://play.tv2.dk/serie/korpset-tv2echo/9", cta: "Se serien" },
-    { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg", logo: "assets/projekter/en-saerlig-samtale-titel.png", ovs: "width:36%;left:4%;right:auto;margin:0;bottom:5%", url: "https://www.dr.dk/drtv/se/en-saerlig-samtale_-kasper-hjulmand_454058", cta: "Se afsnittet" },
-    { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg", url: "https://www.dr.dk/drtv/serie/klam_494237", cta: "Se serien" },
-    { title: "Skabelonloftet", channel: "Video for eventstedet", type: "branded", img: "assets/projekter/skabelonloftet.jpg", url: "skabelonloftet.html", cta: "Se videoerne" },
+    { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png", url: "https://play.tv2.dk/serie/ae-spritte-et-flydende-faellesskab-tvsyd" },
+    { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg", url: "https://underholdning.tv2.dk/2026-11-26-boksen-vender-tilbage-her-er-de-nye-deltagere" },
+    { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg", url: "https://play.tv2.dk/serie/foerst-til-verdens-ende-tv2/6" },
+    { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg", url: "https://play.tv2.dk/serie/korpset-tv2echo/9" },
+    { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg", logo: "assets/projekter/en-saerlig-samtale-titel.png", ovs: "width:36%;left:4%;right:auto;margin:0;bottom:5%", url: "https://www.dr.dk/drtv/se/en-saerlig-samtale_-kasper-hjulmand_454058" },
+    { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg", url: "https://www.dr.dk/drtv/serie/klam_494237" },
+    { title: "Skabelonloftet", channel: "Video for eventstedet", type: "branded", img: "assets/projekter/skabelonloftet.jpg", url: "skabelonloftet.html" },
   ];
 
   const team = [
@@ -29,7 +29,7 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   const card = p => p.url ? `
-    <a class="card" href="${esc(p.url)}"${/^https?:/.test(p.url) ? ' target="_blank" rel="noopener"' : ""}>${cardInner(p)}<span class="play">${esc(p.cta || "Se videoen")}</span></a>` : `
+    <a class="card" href="${esc(p.url)}"${/^https?:/.test(p.url) ? ' target="_blank" rel="noopener"' : ""}>${cardInner(p)}</a>` : `
     <article class="card">${cardInner(p)}</article>`;
 
   const cardInner = p => `

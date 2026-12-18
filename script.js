@@ -5,6 +5,7 @@
     { name: "TV 2", logo: "assets/logoer/tv2.png" },
     { name: "P3 TV", logo: "assets/logoer/p3.png" },
     { name: "24syv", logo: "assets/logoer/24syv.png" },
+    { name: "Forlaget Cobolt", logo: "assets/logoer/cobolt.png" },
   ];
 
   // Projekter. "type" bestemmer om de vises under TV eller Branded content.

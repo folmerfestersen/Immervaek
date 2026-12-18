@@ -3,6 +3,7 @@
   const clients = [
     { name: "TV Syd", logo: "assets/logoer/tv-syd.png" },
     { name: "TV 2", logo: "assets/logoer/tv2.png" },
+    { name: "DR", logo: "assets/logoer/dr.png" },
     { name: "P3 TV", logo: "assets/logoer/p3.png" },
     { name: "24syv", logo: "assets/logoer/24syv.png" },
     { name: "Forlaget Cobolt", logo: "assets/logoer/cobolt.png" },

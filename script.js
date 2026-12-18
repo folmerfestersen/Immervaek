@@ -15,6 +15,8 @@
     { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg" },
     { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg" },
     { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg" },
+    { title: "Korpset", channel: "", type: "tv", img: "assets/projekter/korpset.jpg" },
+    { title: "En særlig samtale", channel: "", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg" },
     { title: "Skabelonloftet", channel: "Video for eventstedet", type: "branded", img: "assets/projekter/skabelonloftet.jpg" },
   ];
 
@@ -28,7 +30,7 @@
   const card = p => `
     <article class="card">
       <div class="pic"><img src="${esc(p.img)}" alt="Still fra ${esc(p.title)}" loading="lazy">${p.logo ? `<img class="ov" src="${esc(p.logo)}" alt="">` : ""}</div>
-      <span class="ch">${esc(p.channel)}</span>
+      ${p.channel ? `<span class="ch">${esc(p.channel)}</span>` : `<span class="ch">&nbsp;</span>`}
       <span class="t">${esc(p.title)}</span>
     </article>`;
 

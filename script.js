@@ -12,6 +12,7 @@
   const projects = [
     { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png" },
     { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg" },
+    { title: "Først til verdens ende", channel: "TV 2", type: "tv", img: "assets/projekter/forst-til-verdens-ende.jpg" },
     { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg" },
     { title: "Indhold til sociale medier", channel: "24syv", type: "branded", img: "assets/projekter/24syv-some.jpg" },
   ];

@@ -18,8 +18,8 @@
   ];
 
   const team = [
-    { name: "Mikkel", initial: "M", role: "Tilrettelægger og medstifter", text: "Kort tekst om Mikkel: baggrund, uddannelse og de historier, han helst vil fortælle." },
-    { name: "Tobias", initial: "T", role: "Tilrettelægger og medstifter", text: "Kort tekst om Tobias: baggrund, uddannelse og de historier, han helst vil fortælle." },
+    { name: "Mikkel", initial: "M", photo: "assets/team/mikkel.jpg", role: "Tilrettelægger og medstifter", text: "Kort tekst om Mikkel: baggrund, uddannelse og de historier, han helst vil fortælle." },
+    { name: "Tobias", initial: "T", photo: "assets/team/tobias.jpg", role: "Tilrettelægger og medstifter", text: "Kort tekst om Tobias: baggrund, uddannelse og de historier, han helst vil fortælle." },
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -47,7 +47,7 @@
 
   document.getElementById("people").innerHTML = team.map(m => `
     <div class="person">
-      <div class="ph" aria-hidden="true">${esc(m.initial)}</div>
+      ${m.photo ? `<img class="ph" src="${esc(m.photo)}" alt="${esc(m.name)}">` : `<div class="ph" aria-hidden="true">${esc(m.initial)}</div>`}
       <h3>${esc(m.name)}</h3>
       <p class="role">${esc(m.role)}</p>
       <p>${esc(m.text)}</p>

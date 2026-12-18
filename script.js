@@ -18,7 +18,8 @@
     { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg" },
     { title: "Korpset", channel: "TV 2", type: "tv", img: "assets/projekter/korpset.jpg" },
     { title: "En særlig samtale", channel: "DR", type: "tv", img: "assets/projekter/en-saerlig-samtale.jpg", logo: "assets/projekter/en-saerlig-samtale-titel.png", ovs: "width:36%;left:4%;right:auto;margin:0;bottom:5%" },
-    { title: "Skabelonloftet", channel: "Video for eventstedet", type: "branded", img: "assets/projekter/skabelonloftet.jpg" },
+    { title: "Hvad giver en by sjæl?", channel: "Skabelonloftet", type: "branded", img: "assets/projekter/skabelonloftet-by-sjael.jpg", url: "https://vimeo.com/1029267544" },
+    { title: "Film om stedet", channel: "Skabelonloftet", type: "branded", img: "assets/projekter/skabelonloftet-film.jpg", url: "https://vimeo.com/1036407353" },
   ];
 
   const team = [
@@ -28,12 +29,14 @@
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  const card = p => `
-    <article class="card">
+  const card = p => p.url ? `
+    <a class="card" href="${esc(p.url)}" target="_blank" rel="noopener">${cardInner(p)}<span class="play">Se videoen</span></a>` : `
+    <article class="card">${cardInner(p)}</article>`;
+
+  const cardInner = p => `
       <div class="pic"><img src="${esc(p.img)}" alt="Still fra ${esc(p.title)}" loading="lazy">${p.logo ? `<img class="ov" src="${esc(p.logo)}" alt=""${p.ovs ? ` style="${esc(p.ovs)}"` : ""}>` : ""}</div>
       ${p.channel ? `<span class="ch">${esc(p.channel)}</span>` : `<span class="ch">&nbsp;</span>`}
-      <span class="t">${esc(p.title)}</span>
-    </article>`;
+      <span class="t">${esc(p.title)}</span>`;
 
   document.getElementById("logo-list").innerHTML = clients
     .map(c => `<li><img src="${esc(c.logo)}" alt="${esc(c.name)}"></li>`).join("");

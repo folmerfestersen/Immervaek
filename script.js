@@ -10,10 +10,10 @@
   // Projekter. "type" bestemmer om de vises under TV eller Branded content.
   // Læg rigtige stills i assets/projekter og ret "img" til fx .jpg.
   const projects = [
-    { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.svg" },
-    { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.svg" },
-    { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.svg" },
-    { title: "Indhold til sociale medier", channel: "24syv", type: "branded", img: "assets/projekter/24syv-some.svg" },
+    { title: "Æ spritte", channel: "TV Syd", type: "tv", img: "assets/projekter/ae-spritte.jpg", logo: "assets/projekter/ae-spritte-logo.png" },
+    { title: "Boksen", channel: "TV 2", type: "tv", img: "assets/projekter/boksen.jpg" },
+    { title: "KLAM", channel: "P3 TV", type: "tv", img: "assets/projekter/klam.jpg" },
+    { title: "Indhold til sociale medier", channel: "24syv", type: "branded", img: "assets/projekter/24syv-some.jpg" },
   ];
 
   const team = [
@@ -25,7 +25,7 @@
 
   const card = p => `
     <article class="card">
-      <div class="pic"><img src="${esc(p.img)}" alt="Still fra ${esc(p.title)}" loading="lazy"></div>
+      <div class="pic"><img src="${esc(p.img)}" alt="Still fra ${esc(p.title)}" loading="lazy">${p.logo ? `<img class="ov" src="${esc(p.logo)}" alt="">` : ""}</div>
       <span class="ch">${esc(p.channel)}</span>
       <span class="t">${esc(p.title)}</span>
     </article>`;

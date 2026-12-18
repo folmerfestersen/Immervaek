@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#1f3a33"/>
-<circle cx="1260" cy="230" r="330" fill="#a8cdb0" opacity=".9"/>
-<rect x="-80" y="610" width="900" height="380" rx="190" fill="#b7a6ec" transform="rotate(-8 400 800)"/>
-<g fill="none" stroke="#a8cdb0" stroke-width="10" opacity=".5"><path d="M0 120 C300 60 500 220 800 150 S1300 40 1600 120"/></g>
-<text x="90" y="560" font-family="Anton, Impact, Arial Black, Arial, sans-serif" font-size="200" font-weight="900" fill="#fff">Æ SPRITTE</text>
-<text x="96" y="640" font-family="Arial, sans-serif" font-weight="700" font-size="44" fill="#fff" opacity=".85">TV SYD</text>
-<text x="1510" y="860" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#fff" opacity=".6">Pladsholder: udskift med still fra produktionen</text>
-</svg>

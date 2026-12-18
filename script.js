@@ -52,4 +52,9 @@
       <p class="role">${esc(m.role)}</p>
       <p>${esc(m.text)}</p>
     </div>`).join("");
+
+  // Fluebenet i logoet tegner sig selv ved indlæsning og igen ved hover.
+  const brand = document.querySelector(".brand");
+  const redraw = () => { brand.classList.remove("draw"); void brand.offsetWidth; brand.classList.add("draw"); };
+  brand.addEventListener("mouseenter", redraw);
 }

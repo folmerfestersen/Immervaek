@@ -6,15 +6,17 @@
 <title>Immervæk</title>
 <meta name="claude:search" content="Testhjemmeside for et dansk produktionsselskab, der laver TV og branded content. Siden har en stor forside med budskabet om historiefortælling, et gitter med projektbilleder, en række med kundelogoer, en præsentation af de to stiftere og en kontaktsektion. Stilen er lys mintgrøn, mørk flaskegrøn og lilla med Space Grotesk og et logo, hvor V er et animeret flueben.">
 <meta name="description" content="Immervæk er et produktionsselskab for TV og branded content, drevet af to tilrettelæggere, der lever af gode historier.">
+<meta name="theme-color" content="#17533d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#indhold">Spring til indhold</a>
 
 <header class="top">
-  <a class="brand draw" href="#start" aria-label="Immervæk"><span aria-hidden="true">IMMER</span><svg class="check" viewBox="0 0 100 72" aria-hidden="true"><path pathLength="1" d="M6 8 L40 62 L108 -30"/></svg><span aria-hidden="true">ÆK</span></a>
+  <a class="brand draw" href="#start" aria-label="Immervæk" translate="no"><span aria-hidden="true">IMMER</span><svg class="check" viewBox="0 0 100 72" aria-hidden="true"><path pathLength="1" d="M6 8 L40 62 L108 -30"/></svg><span aria-hidden="true">ÆK</span></a>
   <nav>
     <a href="#tv">TV</a>
     <a href="#branded">Branded content</a>
@@ -23,7 +25,7 @@
   </nav>
 </header>
 
-<main>
+<main id="indhold">
   <section id="start" class="hero">
     <div class="hero-text">
       <h1>Vi lever af historier</h1>
@@ -34,10 +36,10 @@
       </div>
     </div>
     <div class="hero-pics" aria-hidden="true">
-      <img src="assets/projekter/boksen.jpg" alt="">
-      <img src="assets/projekter/forst-til-verdens-ende.jpg" alt="">
+      <img src="assets/projekter/boksen.jpg" alt="" width="1200" height="675">
+      <img src="assets/projekter/forst-til-verdens-ende.jpg" alt="" width="1200" height="675">
       <div class="front">
-        <img src="assets/projekter/ae-spritte.jpg" alt="">
+        <img src="assets/projekter/ae-spritte.jpg" alt="" width="1200" height="675" fetchpriority="high">
         <img class="ov" src="assets/projekter/ae-spritte-logo.png" alt="">
       </div>
     </div>
